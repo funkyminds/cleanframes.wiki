@@ -37,4 +37,6 @@ frame
  .clean[UdfModel]
 ```
 
+Notice that there is no imports from `cleanframes.instances` package.
+
 Full running code example can be found [here](https://github.com/funkyminds/cleanframes/tree/0.3.x/src/test/scala/cleanframes/UdfApproachTest.scala).
