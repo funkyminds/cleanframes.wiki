@@ -28,11 +28,13 @@ First import allows us to use scala function and executes it within `scala.util.
 
 Second import materializes above transformation within udf function as a `cleanframes.Cleaner` instance.
 
-Call the API:
+Rename columns and call the API:
 ```scala
 import cleanframes.syntax._ 
 
-frame.clean[UdfModel]
+frame
+ .toDF("col1", "col2", "col3")
+ .clean[UdfModel]
 ```
 
 Full running code example can be found [here](https://github.com/funkyminds/cleanframes/tree/0.3.x/src/it/scala/cleanframes/AutomaticDataFrameCleaningExampleTest.scala).
