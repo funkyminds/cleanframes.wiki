@@ -1,6 +1,6 @@
 Welcome to the cleanframes wiki!
 
-`cleanframes` is a library that resolves transformations for all parameters defined in a case class.
+__Clean Frames__ is a library that resolves transformations for all parameters defined in a case class.
 
 The core class is a type-class ```Cleaner```.
 
