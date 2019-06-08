@@ -13,9 +13,9 @@ Define scala functions used for transformations:
 ```scala 
 import java.lang._
 
-implicit lazy val col1Transformer: String => Int = a => Integer.parseInt(a) * 2
-implicit lazy val col2Transformer: String => Double = (a: String) => Double.parseDouble(a) * 3
-implicit lazy val col3transformer: String => Float = a => { Float.parseFloat(a) + 100 }
+implicit val col1Transformer: String => Int = a => Integer.parseInt(a) * 2
+implicit val col2Transformer: String => Double = (a: String) => Double.parseDouble(a) * 3
+implicit val col3transformer: String => Float = a => { Float.parseFloat(a) + 100 }
 ```
 
 Add imports relevant imports:
