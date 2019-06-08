@@ -35,4 +35,4 @@ import cleanframes.syntax._
 frame.clean[UdfModel]
 ```
 
-Full running code example can be found [here](src/it/scala/cleanframes/AutomaticDataFrameCleaningExampleTest.scala).
+Full running code example can be found [here](https://github.com/funkyminds/cleanframes/tree/0.3.x/src/it/scala/cleanframes/AutomaticDataFrameCleaningExampleTest.scala).
